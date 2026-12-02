@@ -1,0 +1,12 @@
+# Secrets & environment files
+.env
+.env.*
+
+# Python virtual environments & cache
+backend/venv/
+__pycache__/
+*.pyc
+
+# Next.js dependencies & build output
+frontend/node_modules/
+frontend/.next/
