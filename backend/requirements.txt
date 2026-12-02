@@ -1,6 +1,6 @@
 fastapi
 uvicorn[standard]
-google-genai
+openai
 python-dotenv
-pydantic        
+pydantic
 supabase
